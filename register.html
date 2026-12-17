@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация — KŌDE</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='16' font-weight='700'%3EK%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="pt-16 antialiased min-h-screen flex flex-col">
+  <header class="site-header">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="text-lg sm:text-xl font-bold tracking-[0.22em] uppercase text-neutral-950 hover:opacity-75 transition">
+        KŌDE
+      </a>
+
+      <nav aria-label="Основная навигация" class="hidden md:flex items-center space-x-8 text-xs uppercase tracking-[0.16em] font-medium text-neutral-700">
+        <a href="catalog.html" class="hover:text-neutral-950 focus:outline-none focus:underline transition">Каталог</a>
+        <a href="about.html" class="hover:text-neutral-950 focus:outline-none focus:underline transition">О бренде</a>
+        <a href="dashboard.html" class="hover:text-neutral-950 focus:outline-none focus:underline transition">Кабинет</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-3 text-xs font-medium">
+        <a href="login.html" class="px-3 py-2 rounded-lg border border-neutral-300 text-neutral-900 hover:bg-neutral-100 focus:outline-none focus:ring-2 focus:ring-neutral-900 transition">
+          Войти
+        </a>
+        <a href="register.html" class="primary-btn px-3 sm:px-4 py-2">
+          Регистрация
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 flex items-center justify-center px-4 sm:px-6 lg:px-8 py-12 bg-neutral-100">
+    <form action="dashboard.html" method="get" class="w-full max-w-lg bg-white border border-neutral-200 rounded-2xl p-6 sm:p-8 space-y-4 shadow-sm">
+      <div class="space-y-1">
+        <p class="text-xs uppercase tracking-[0.2em] text-neutral-500">Новый участник</p>
+        <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-neutral-950">Регистрация</h1>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label for="reg-firstname" class="block text-xs uppercase tracking-[0.12em] font-medium text-neutral-700 mb-1.5">
+            Имя
+          </label>
+          <input
+            id="reg-firstname"
+            name="firstname"
+            type="text"
+            required
+            minlength="2"
+            pattern="[А-Яа-яЁёA-Za-z\- ]+"
+            placeholder="Артём"
+            class="w-full rounded-lg border border-neutral-300 px-3.5 py-2.5 text-sm text-neutral-950 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:border-neutral-900 transition"
+          >
+        </div>
+
+        <div>
+          <label for="reg-lastname" class="block text-xs uppercase tracking-[0.12em] font-medium text-neutral-700 mb-1.5">
+            Фамилия
+          </label>
+          <input
+            id="reg-lastname"
+            name="lastname"
+            type="text"
+            required
+            minlength="2"
+            pattern="[А-Яа-яЁёA-Za-z\- ]+"
+            placeholder="Соколов"
+            class="w-full rounded-lg border border-neutral-300 px-3.5 py-2.5 text-sm text-neutral-950 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:border-neutral-900 transition"
+          >
+        </div>
+      </div>
+
+      <div>
+        <label for="reg-email" class="block text-xs uppercase tracking-[0.12em] font-medium text-neutral-700 mb-1.5">
+          E-mail
+        </label>
+        <input
+          id="reg-email"
+          name="email"
+          type="email"
+          required
+          placeholder="artem@example.com"
+          class="w-full rounded-lg border border-neutral-300 px-3.5 py-2.5 text-sm text-neutral-950 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:border-neutral-900 transition"
+        >
+      </div>
+
+      <div>
+        <label for="reg-phone" class="block text-xs uppercase tracking-[0.12em] font-medium text-neutral-700 mb-1.5">
+          Телефон
+        </label>
+        <input
+          id="reg-phone"
+          name="phone"
+          type="tel"
+          required
+          pattern="[\+]?[0-9\s\-\(\)]{10,18}"
+          placeholder="+7 (999) 123-45-67"
+          class="w-full rounded-lg border border-neutral-300 px-3.5 py-2.5 text-sm text-neutral-950 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:border-neutral-900 transition"
+        >
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label for="reg-password" class="block text-xs uppercase tracking-[0.12em] font-medium text-neutral-700 mb-1.5">
+            Пароль
+          </label>
+          <input
+            id="reg-password"
+            name="password"
+            type="password"
+            required
+            minlength="6"
+            placeholder="Минимум 6 символов"
+            class="w-full rounded-lg border border-neutral-300 px-3.5 py-2.5 text-sm text-neutral-950 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:border-neutral-900 transition"
+          >
+        </div>
+
+        <div>
+          <label for="reg-password-confirm" class="block text-xs uppercase tracking-[0.12em] font-medium text-neutral-700 mb-1.5">
+            Повтор пароля
+          </label>
+          <input
+            id="reg-password-confirm"
+            name="password_confirm"
+            type="password"
+            required
+            minlength="6"
+            placeholder="Повторите пароль"
+            class="w-full rounded-lg border border-neutral-300 px-3.5 py-2.5 text-sm text-neutral-950 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:border-neutral-900 transition"
+          >
+        </div>
+      </div>
+
+      <div class="pt-1">
+        <label for="reg-agree" class="flex items-start gap-2.5 text-xs text-neutral-600 cursor-pointer">
+          <input
+            id="reg-agree"
+            name="agree"
+            type="checkbox"
+            required
+            class="mt-0.5 rounded border-neutral-300 text-neutral-900 focus:ring-2 focus:ring-neutral-900"
+          >
+          <span>Я согласен с правилами магазина и обработкой персональных данных</span>
+        </label>
+      </div>
+
+      <button type="submit" class="primary-btn w-full py-3 text-xs sm:text-sm font-semibold uppercase tracking-[0.14em] cursor-pointer">
+        Зарегистрироваться
+      </button>
+
+      <p class="text-center text-sm text-neutral-600 pt-2 border-t border-neutral-100">
+        Уже есть аккаунт?
+        <a href="login.html" class="font-semibold text-neutral-950 hover:underline focus:outline-none focus:ring-2 focus:ring-neutral-900 rounded px-1">
+          Войти
+        </a>
+      </p>
+    </form>
+  </main>
+
+  <footer class="bg-neutral-900 text-neutral-300 border-t border-neutral-800">
+    <div class="max-w-7xl mx-auto py-10 px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 text-sm">
+      <div>
+        <p class="text-white font-bold tracking-[0.2em] uppercase mb-2">KŌDE</p>
+        <p class="text-neutral-400">Минималистичный магазин уличной одежды.</p>
+      </div>
+      <div>
+        <p class="text-white font-semibold uppercase tracking-[0.14em] text-xs mb-2">Навигация</p>
+        <ul class="space-y-1.5">
+          <li><a href="index.html" class="hover:text-white">Главная</a></li>
+          <li><a href="catalog.html" class="hover:text-white">Каталог</a></li>
+          <li><a href="about.html" class="hover:text-white">О бренде</a></li>
+          <li><a href="login.html" class="hover:text-white">Вход</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-white font-semibold uppercase tracking-[0.14em] text-xs mb-2">Личный кабинет</p>
+        <a href="dashboard.html" class="text-white underline hover:text-neutral-200">Перейти в кабинет</a>
+      </div>
+    </div>
+    <div class="border-t border-neutral-800 py-4 px-4 text-center text-xs text-neutral-500">
+      © 2026 KŌDE. Все права защищены.
+    </div>
+  </footer>
+</body>
+</html>
