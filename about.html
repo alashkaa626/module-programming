@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О бренде — KŌDE</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='16' font-weight='700'%3EK%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="pt-16 antialiased min-h-screen flex flex-col">
+  <header class="site-header">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="text-lg sm:text-xl font-bold tracking-[0.22em] uppercase text-neutral-950 hover:opacity-75 transition">
+        KŌDE
+      </a>
+
+      <nav aria-label="Основная навигация" class="hidden md:flex items-center space-x-8 text-xs uppercase tracking-[0.16em] font-medium text-neutral-700">
+        <a href="catalog.html" class="hover:text-neutral-950 focus:outline-none focus:underline transition">Каталог</a>
+        <a href="about.html" class="text-neutral-950 underline transition">О бренде</a>
+        <a href="dashboard.html" class="hover:text-neutral-950 focus:outline-none focus:underline transition">Кабинет</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-3 text-xs font-medium">
+        <a href="login.html" class="px-3 py-2 rounded-lg border border-neutral-300 text-neutral-900 hover:bg-neutral-100 focus:outline-none focus:ring-2 focus:ring-neutral-900 transition">
+          Войти
+        </a>
+        <a href="register.html" class="primary-btn px-3 sm:px-4 py-2">
+          Регистрация
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-10">
+    <section class="hero-animate space-y-4">
+      <p class="text-xs uppercase tracking-[0.2em] text-neutral-500">Концепция</p>
+      <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-neutral-950">О бренде KŌDE</h1>
+      <p class="text-base text-neutral-600 leading-relaxed">
+        KŌDE объединяет архитектурный минимализм, практичность уличной одежды и внимание к деталям. Каждая вещь проектируется как базовая единица гардероба на несколько сезонов.
+      </p>
+    </section>
+
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <article class="bg-neutral-100 border border-neutral-200 rounded-xl p-6 space-y-2">
+        <h2 class="text-lg font-bold text-neutral-950">Материалы и крой</h2>
+        <p class="text-sm text-neutral-600 leading-relaxed">
+          Используем плотный хлопок, устойчивую к износу фурнитуру и проверенные лекала со свободной посадкой.
+        </p>
+      </article>
+      <article class="bg-neutral-100 border border-neutral-200 rounded-xl p-6 space-y-2">
+        <h2 class="text-lg font-bold text-neutral-950">Единая система</h2>
+        <p class="text-sm text-neutral-600 leading-relaxed">
+          Нейтральная палитра позволяет легко сочетать верхнюю одежду, худи и брюки между собой без визуального шума.
+        </p>
+      </article>
+    </section>
+
+    <div class="flex flex-wrap gap-3">
+      <a href="catalog.html" class="primary-btn px-6 py-3 text-xs uppercase tracking-[0.14em] font-semibold">
+        Перейти в каталог
+      </a>
+      <a href="register.html" class="px-6 py-3 rounded-xl border border-neutral-900 text-xs uppercase tracking-[0.14em] font-semibold text-neutral-900 hover:bg-neutral-900 hover:text-white transition">
+        Зарегистрироваться
+      </a>
+    </div>
+  </main>
+
+  <footer class="bg-neutral-900 text-neutral-300 border-t border-neutral-800">
+    <div class="max-w-7xl mx-auto py-10 px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 text-sm">
+      <div>
+        <p class="text-white font-bold tracking-[0.2em] uppercase mb-2">KŌDE</p>
+        <p class="text-neutral-400">Минималистичный магазин уличной одежды.</p>
+      </div>
+      <div>
+        <p class="text-white font-semibold uppercase tracking-[0.14em] text-xs mb-2">Навигация</p>
+        <ul class="space-y-1.5">
+          <li><a href="index.html" class="hover:text-white">Главная</a></li>
+          <li><a href="catalog.html" class="hover:text-white">Каталог</a></li>
+          <li><a href="dashboard.html" class="hover:text-white">Личный кабинет</a></li>
+          <li><a href="login.html" class="hover:text-white">Вход</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-white font-semibold uppercase tracking-[0.14em] text-xs mb-2">Профиль</p>
+        <a href="login.html" class="text-white underline hover:text-neutral-200">Войти в аккаунт</a>
+      </div>
+    </div>
+    <div class="border-t border-neutral-800 py-4 px-4 text-center text-xs text-neutral-500">
+      © 2026 KŌDE. Все права защищены.
+    </div>
+  </footer>
+</body>
+</html>
