@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — KŌDE</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='16' font-weight='700'%3EK%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="pt-16 antialiased min-h-screen flex flex-col">
+  <header class="site-header">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="text-lg sm:text-xl font-bold tracking-[0.22em] uppercase text-neutral-950 hover:opacity-75 transition">
+        KŌDE
+      </a>
+
+      <nav aria-label="Основная навигация" class="hidden md:flex items-center space-x-8 text-xs uppercase tracking-[0.16em] font-medium text-neutral-700">
+        <a href="catalog.html" class="text-neutral-950 underline transition">Каталог</a>
+        <a href="about.html" class="hover:text-neutral-950 focus:outline-none focus:underline transition">О бренде</a>
+        <a href="dashboard.html" class="hover:text-neutral-950 focus:outline-none focus:underline transition">Кабинет</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-3 text-xs font-medium">
+        <a href="login.html" class="px-3 py-2 rounded-lg border border-neutral-300 text-neutral-900 hover:bg-neutral-100 focus:outline-none focus:ring-2 focus:ring-neutral-900 transition">
+          Войти
+        </a>
+        <a href="register.html" class="primary-btn px-3 sm:px-4 py-2">
+          Регистрация
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
+    <section class="hero-animate border-b border-neutral-200 pb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+      <div>
+        <p class="text-xs uppercase tracking-[0.2em] text-neutral-500">Drop 01 · Archive</p>
+        <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-neutral-950 mt-1">Каталог одежды</h1>
+      </div>
+      <a href="index.html" class="text-xs uppercase tracking-[0.14em] font-medium text-neutral-700 hover:text-neutral-950 underline">
+        ← На главную
+      </a>
+    </section>
+
+    <section class="products-grid">
+      <article class="product-card flex flex-col">
+        <span class="product-badge">Новинка</span>
+        <div class="aspect-[4/5] bg-neutral-100 overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=80"
+            alt="Худи Heavy Boxy Hoodie чёрного цвета"
+            class="w-full h-full object-cover hover:scale-105 transition duration-500"
+          >
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+          <div>
+            <p class="text-xs uppercase tracking-[0.14em] text-neutral-500">Hoodie · 500 GSM</p>
+            <h2 class="text-lg font-semibold text-neutral-950 mt-1">Heavy Boxy Hoodie</h2>
+            <p class="text-sm text-neutral-600 mt-1">Плотный футер с фактурной обработкой и свободной посадкой.</p>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-neutral-100">
+            <span class="text-base font-bold text-neutral-950">12 900 ₽</span>
+            <a href="dashboard.html" class="primary-btn px-3.5 py-2 text-xs font-medium">В корзину</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card flex flex-col">
+        <span class="product-badge">−15%</span>
+        <div class="aspect-[4/5] bg-neutral-100 overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80"
+            alt="Куртка Technical Shell Jacket серого цвета"
+            class="w-full h-full object-cover hover:scale-105 transition duration-500"
+          >
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+          <div>
+            <p class="text-xs uppercase tracking-[0.14em] text-neutral-500">Outerwear · Shell</p>
+            <h2 class="text-lg font-semibold text-neutral-950 mt-1">Technical Shell Jacket</h2>
+            <p class="text-sm text-neutral-600 mt-1">Лёгкая верхняя одежда с защитой от ветра и влаги.</p>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-neutral-100">
+            <span class="text-base font-bold text-neutral-950">18 400 ₽</span>
+            <a href="dashboard.html" class="primary-btn px-3.5 py-2 text-xs font-medium">В корзину</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card flex flex-col">
+        <span class="product-badge">Base</span>
+        <div class="aspect-[4/5] bg-neutral-100 overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&q=80"
+            alt="Брюки Wide Cargo Trousers графитового оттенка"
+            class="w-full h-full object-cover hover:scale-105 transition duration-500"
+          >
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+          <div>
+            <p class="text-xs uppercase tracking-[0.14em] text-neutral-500">Trousers · Relaxed Fit</p>
+            <h2 class="text-lg font-semibold text-neutral-950 mt-1">Wide Cargo Trousers</h2>
+            <p class="text-sm text-neutral-600 mt-1">Объёмный силуэт и прочная ткань для повседневной носки.</p>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-neutral-100">
+            <span class="text-base font-bold text-neutral-950">14 200 ₽</span>
+            <a href="dashboard.html" class="primary-btn px-3.5 py-2 text-xs font-medium">В корзину</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="bg-neutral-900 text-neutral-300 border-t border-neutral-800">
+    <div class="max-w-7xl mx-auto py-10 px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 text-sm">
+      <div>
+        <p class="text-white font-bold tracking-[0.2em] uppercase mb-2">KŌDE</p>
+        <p class="text-neutral-400">Минималистичный магазин уличной одежды.</p>
+      </div>
+      <div>
+        <p class="text-white font-semibold uppercase tracking-[0.14em] text-xs mb-2">Навигация</p>
+        <ul class="space-y-1.5">
+          <li><a href="index.html" class="hover:text-white">Главная</a></li>
+          <li><a href="about.html" class="hover:text-white">О бренде</a></li>
+          <li><a href="dashboard.html" class="hover:text-white">Личный кабинет</a></li>
+          <li><a href="login.html" class="hover:text-white">Вход</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-white font-semibold uppercase tracking-[0.14em] text-xs mb-2">Регистрация</p>
+        <a href="register.html" class="text-white underline hover:text-neutral-200">Создать аккаунт покупателя</a>
+      </div>
+    </div>
+    <div class="border-t border-neutral-800 py-4 px-4 text-center text-xs text-neutral-500">
+      © 2026 KŌDE. Все права защищены.
+    </div>
+  </footer>
+</body>
+</html>
